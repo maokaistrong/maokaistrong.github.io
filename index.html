@@ -23,7 +23,9 @@
   h2 { font-size:22px; margin:52px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line); }
   ul { padding-left:20px; margin:0; }
   li { margin:6px 0; }
-  .pub { margin:0 0 28px; }
+  .pub { margin:0 0 28px; display:flex; gap:24px; align-items:center; }
+  .thumb { flex:0 0 280px; }
+  .thumb img { display:block; width:100%; height:auto; }
   .pub p { margin:2px 0; }
   .pub .title { font-weight:700; }
   .pub .meta { color:var(--muted); }
@@ -32,6 +34,8 @@
   @media (max-width:600px) {
     main { padding-top:40px; }
     header { flex-direction:column-reverse; gap:20px; }
+    .pub { display:block; }
+    .thumb { display:block; margin-bottom:12px; }
     .photo { width:128px; height:128px; }
   }
   .room{position:relative;margin:-32px 0 0;aspect-ratio:318/228}
@@ -96,9 +100,12 @@
 
   <!-- 논문을 추가할 때는 이 article 전체를 복사하세요. -->
   <article class="pub">
+    <a class="thumb" href="mushroom.png"><img src="mushroom.png" width="1200" height="504" alt="Overview of MUSHROOM: a robot revisits rooms after objects move, with static and dynamic spatial questions"></a>
+    <div>
     <p class="title">MUSHROOM: Benchmarking Long-Term Spatial Reasoning in Multi-Room Environments</p>
     <p><strong>Daehyun Kim</strong>*, Hanyoung Kim*, Hyounghun Kim</p>
     <p class="meta">ICLR 2027</p>
+    </div>
   </article>
 
   <h2>Education</h2>
